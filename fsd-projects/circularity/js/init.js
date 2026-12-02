@@ -94,10 +94,11 @@ var init = function (window) {
                 circle.x = canvas.width;
             }
              if (circle.y < 0) {
-                circle.x = canvas.hight;
+                circle.y = canvas.height;
             }
-             if (circle.y > canvas.hight ) {
-                circle.x = 0;
+             if (circle.y > canvas.height ) {
+                circle.y = 26;
+
             }
  
 
